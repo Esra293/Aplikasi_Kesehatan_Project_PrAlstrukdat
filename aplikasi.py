@@ -38,3 +38,4 @@ st.session_state["halaman_aktif"] = menu
 
 kota = st.sidebar.selectbox("Kota / lokasi cuaca", list(LOKASI_KOORDINAT.keys()))
 lat, lon = LOKASI_KOORDINAT[kota]
+test
